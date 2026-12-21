@@ -1,0 +1,27 @@
+{
+  "id": "raai",
+  "name": {
+    "ar": "راعي — ذكاء الماشية",
+    "en": "Raai Livestock Intelligence"
+  },
+  "description": {
+    "ar": "منصة RCTC لتتبع الماشية وإدارة صحتها وإنتاجيتها في الأردن",
+    "en": "RCTC human-centric livestock tracking, health, and productivity platform for Jordan"
+  },
+  "status": "running",
+  "priority": 2,
+  "revenue": "unknown",
+  "progress": 8,
+  "tags": [
+    "livestock",
+    "iot",
+    "rctc",
+    "jordan",
+    "concept"
+  ],
+  "sessions": [],
+  "links": [],
+  "owner": "Suhib Asrawi",
+  "created": "2026-12-21T10:55:22.779Z",
+  "updated": "2026-12-21T10:55:22.779Z"
+}

@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+:root {
+  --background: #f4efe4;
+  --foreground: #1c2416;
+  --card: #fffaf3;
+  --muted: #e7e0d2;
+  --muted-foreground: #5c6754;
+  --line: #d9cfbc;
+  --olive: #2f4a34;
+  --olive-2: #6e8b62;
+  --clay: #b8613a;
+  --sand: #efe4cf;
+  --ink: #1c2416;
+  --danger: #9b3b2f;
+  --warn: #a36b16;
+  --ok: #2f6b45;
+  --radius: 1.15rem;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-line: var(--line);
+  --color-olive: var(--olive);
+  --color-olive-2: var(--olive-2);
+  --color-clay: var(--clay);
+  --color-sand: var(--sand);
+  --color-ink: var(--ink);
+  --color-danger: var(--danger);
+  --color-warn: var(--warn);
+  --color-ok: var(--ok);
+  --font-sans: var(--font-kufi), "Segoe UI", Tahoma, sans-serif;
+  --radius-xl: var(--radius);
+}
+
+* { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; }
+
+body {
+  margin: 0;
+  background:
+    radial-gradient(900px 420px at 100% -10%, rgba(184, 97, 58, 0.14), transparent 60%),
+    radial-gradient(700px 380px at -10% 20%, rgba(110, 139, 98, 0.18), transparent 55%),
+    var(--background);
+  color: var(--foreground);
+}
+
+a { color: inherit; }
+
+button, input, select, textarea { font: inherit; }
+
+:focus-visible {
+  outline: 3px solid #b8613a;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+.reveal {
+  animation: rise 0.6s ease both;
+}
+
+@keyframes rise {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: none; }
+}

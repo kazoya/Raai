@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "updated": "2026-12-21T10:55:39.179Z",
+  "sections": {
+    "done": [],
+    "findings": [
+      {
+        "id": "b-e8548517",
+        "text": "Skills inspected: local C:\\rctc-skill and C:\\Factories\\.cursor\\skills; GitHub kazoya/rctc-skill (not rctc-skills). WSL is Ubuntu 26.04, not Kali; no SKILL.md found inside WSL. Kali Linux is not installed on this machine.",
+        "date": "2026-12-21T10:55:38.509Z",
+        "by": "other",
+        "source": "mcp",
+        "evidence": "gh api repos/kazoya/rctc-skill; wsl -l -v; find SKILL.md in Ubuntu"
+      }
+    ],
+    "current": [
+      {
+        "id": "b-92e0dcfa",
+        "text": "Building the bilingual RTL Next.js concept platform, feasibility study, calculator, and farm simulation, then GitHub + Vercel deploy.",
+        "date": "2026-12-21T10:55:39.179Z",
+        "by": "other",
+        "source": "mcp"
+      }
+    ],
+    "next": [],
+    "improvements": [],
+    "suggestions": [],
+    "decisions": [
+      {
+        "id": "b-c2a816ce",
+        "text": "Product name: Raai / راعي under RCTC. Layered hardware: RFID for all heads, activity/GPS only on selected animals. Demo data labeled simulation. No veterinary diagnosis claims.",
+        "date": "2026-12-21T10:55:38.902Z",
+        "by": "other",
+        "source": "mcp",
+        "evidence": "User brief sections 2-4 and 8"
+      }
+    ],
+    "blockers": [],
+    "constraints": []
+  }
+}
