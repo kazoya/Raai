@@ -1,5 +1,8 @@
 # راعي — Raai
 
+- الإنتاج: https://raai-seven.vercel.app
+- المستودع: https://github.com/kazoya/Raai
+
 نظام تشغيل القطيع المتمحور حول الإنسان، تحت مظلة RCTC.
 
 Human-Centric Livestock AI OS — Powered by RCTC.
